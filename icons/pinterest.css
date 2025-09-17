@@ -1,0 +1,313 @@
+body{
+    max-width: 100%;
+    
+    height: 150vh;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    width: auto;
+    padding: 20px 15px;
+    position: sticky;
+    top: 0;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 20px 15px;
+}
+.corner{
+    border-radius: 25px;
+    border: 1px solid gray;
+    width: 200px;
+    height: 30px;
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #649967;
+    text-align: center;
+    color: white;
+}
+.nav-right{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    cursor: pointer;
+}
+.nav-left:hover{
+    background-color: #f8f7f2;
+    border-radius: 10px;
+}
+.corner:hover{
+    background-color: #f8f7f2;
+}
+.notification{
+    position: relative;
+    padding: 15px 5px 5px 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+.plus-99{
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    font-size: 12px;
+    text-align: center;
+    padding: 2px;
+    position: absolute;
+    top: 3px;
+    left: 5px;
+}
+.notification:hover{
+    background-color: #F8F7F2;
+}
+.notify{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 8px 10px;
+    position: absolute;
+    top: 50px;
+    right: -30px;
+    font-size: 12px;
+    display: none;
+}
+.notify1{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 8px 10px;
+    position: absolute;
+    top: 50px;
+    right: -20px;
+    font-size: 12px;
+    display: none;
+}
+
+.notification:hover .notify{
+    display: block;
+}
+.notification:hover .notify1{
+    display: block;
+}
+.message{
+    padding: 10px 5px;
+
+}
+.hovercircle{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.profile{
+    margin-left: 20px;
+    width: 60px;
+}
+.account{
+    width: 150px;
+}
+
+.card{
+    width: 18%;
+    height: 120px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px 0 10px;
+    justify-content: space-between;
+
+}
+.card1{
+    background-color: #D0D1CF;
+}
+.card2{
+    background-color: #888884;
+}
+.card3{
+    background-color: #B6ADAA;
+}
+.card4{
+    background-color: #EDDDBB;
+}
+.card5{
+    background-color: #BDBBB2;
+}
+.for-you{
+    display: flex;
+   justify-content: space-evenly;
+}
+.card-images div{
+    width: 60px;
+    height: 80px;
+    border-radius: 20px;
+    border: 2px solid white;
+    position: absolute;
+    top: -40px;
+}
+.card-images{
+    display: flex;
+    position: relative;
+}
+.card-images div:nth-child(1) {
+   background-image: url("img/Image_fx\ \(1\).jpg");
+    transform: rotate(-20deg);
+}
+.card-images div:nth-child(2) {
+    background-image: url("img/Image_fx\ \(2\).jpg");
+    left: 30px;
+    transform: rotate(-10deg);
+}
+.card-images div:nth-child(3) {
+  background-image: url("img/Image_fx\ \(1\).jpg");
+    left: 50px;
+    transform: rotate(10deg);
+}
+
+.card-text span:first-child{
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+
+.fixed{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+}
+.fixedhover{
+    background-color: black;
+    color: white;
+    padding: 5px 5px;
+    text-align: center;
+    font-size: 10px;
+    border-radius: 10px;
+    text-align: center;
+    position: absolute;
+    top: -10px;
+    display: none;
+}
+.fixed:hover .fixedhover{
+    display: block;
+}
+
+main{
+    margin: 20px 10px;
+    display: flex;
+}
+
+.col-card-image{
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+}
+.cci1{
+    background-image: url("img/Image_fx\ \(2\).jpg");
+}
+.cci2{
+    background-image: url("img/Image_fx\ \(2\).jpg");
+}
+.cci3{
+    background-image: url("img/Image_fx\ \(2\).jpg");
+}
+.cci4{
+    background-image: url("img/Image_fx\ \(2\).jpg");
+}
+.cci5{
+    background-image: url("img/Image_fx\ \(2\).jpg");
+}
+.col-card-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    position: relative;
+}
+.more{
+    padding: 5px;
+}
+.more:hover{
+    background-color: #fafaf9;
+    border-radius: 40%;
+    cursor: pointer;
+    display: block;
+}
+.more:hover .moretools{
+    display: block;
+}
+.moreTools{
+    width: 270px;
+    height: 180px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 10px;
+    position: absolute;
+    left: 40px;
+    top: -215px;
+    display: none;
+}
+.toolsParent:hover .moreTools{
+    display: block;
+}
+.tools{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 5px;
+    border-radius: 10px;
+}
+.tools:hover{
+    background-color: #f6f6f3;
+    cursor: pointer;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+
+.col-card-image:hover{
+    background-color: rgb(0, 0, 0, 0.2);
+    background-blend-mode: overlay;
+}
+.design{
+    color: white;
+    font-size: 16px;
+}
+.save{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+}
+.card-top{
+    display: flex;
+    align-items: center;
+}
